@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responses API 챗봇</title>
+  </head>
+  <body>
+    <main class="chat">
+      <header class="chat-header">
+        <div>
+          <h1>Responses API 챗봇</h1>
+          <p class="model" id="model"></p>
+        </div>
+        <button class="reset" id="reset" type="button" disabled>대화 초기화</button>
+      </header>
+      <div class="connection" role="status">
+        <span>API 상태</span>
+        <strong id="api-status">키 미설정</strong>
+      </div>
+      <p class="notice" id="notice" role="status" hidden></p>
+      <section class="conversation" aria-label="대화">
+        <p class="empty" id="empty">메시지를 보내 대화를 시작하세요.</p>
+        <div id="messages" role="log" aria-label="대화 기록"></div>
+      </section>
+      <form id="composer">
+        <label for="message">메시지</label>
+        <textarea id="message" rows="2" placeholder="질문을 입력하세요"></textarea>
+        <button id="send" type="submit" disabled>전송</button>
+      </form>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
